@@ -1,2 +1,2 @@
 # ふゆみき
-https://fuyunet.pages.dev
+プログラミングできません。
